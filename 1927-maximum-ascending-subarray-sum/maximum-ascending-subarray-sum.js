@@ -8,11 +8,11 @@ var maxAscendingSum = function(nums) {
     for (let i = 0; i < nums.length - 1; i++) {
         if (nums[i] < nums[i + 1]) {
             currSum += nums[i + 1];
-            maxSum = Math.max(currSum, maxSum);
         } else {
-            maxSum = Math.max(currSum, maxSum);
+            /* maxSum = Math.max(currSum, maxSum) */;
             currSum = nums[i + 1];
         }
+        maxSum = Math.max(currSum, maxSum);
     }
     return maxSum;
 };
