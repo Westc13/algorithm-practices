@@ -10,11 +10,11 @@ var maximumPopulation = function(logs) {
         for (let log of logs) {
             if (log[0] <= i && log[1] > i) {
                 count++;
-                if (count > maxPopulation) {
-                    maxPopulation = count;
-                    earliestYear = i;
-                }
             }
+        }
+        if (count > maxPopulation) {
+            maxPopulation = count;
+            earliestYear = i;
         }
     }
     return earliestYear;
